@@ -1,0 +1,355 @@
+.dashboard-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Header splits left and right columns */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* changed from flex-start */
+  margin-bottom: 30px;
+  width: 100%;
+  flex-direction: row;
+}
+
+/* Left side buttons container */
+.dashboard-left-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  margin-top: 120px; 
+  width: 180px; 
+}
+
+/* Style for the three left buttons */
+.dashboard-btn {
+  padding: 10px 20px;
+  background-color: #3a86ff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.25s ease;
+  width: 180px;
+  text-align: center;
+}
+
+.dashboard-btn:hover {
+  background-color: #265fcc;
+}
+
+/* Right side greeting + logout container */
+.greeting-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 200px; /* ensure it takes some space on right */
+}
+
+/* Greeting text + profile pic */
+.greeting {
+  display: flex;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.dashboard-profile-pic {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  margin-left: 12px;
+  object-fit: cover;
+  border: 2px solid #666;
+}
+
+/* Logout button */
+.logout-button {
+  padding: 8px 16px;
+  background-color: #ff4d4d;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.logout-button:hover {
+  background-color: #cc0000;
+}
+
+.habit-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.habit-form input {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 180px;
+  align-items: center;
+}
+
+.create-habit-button {
+  padding: 8px 15px; 
+  background-color: #3a86ff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-size: 0.9rem;
+  height: 39px;
+  margin-top: 7px; 
+}
+
+.create-habit-button:hover {
+  background-color: #265fcc;
+}
+
+.habit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.habit-card {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  background-color: #f8f9ff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.habit-card h3 {
+  margin: 0 0 8px;
+  color: #222;
+}
+
+.habit-card p {
+  margin: 4px 0 12px;
+  font-weight: 500;
+}
+
+.progress-bar {
+  background-color: #e0e0e0;
+  height: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #3a86ff;
+}
+
+.checkin-button {
+  padding: 8px 16px;
+  background-color: #00b894;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checkin-button:hover {
+  background-color: #019874;
+}
+.delete-button {
+  padding: 8px 16px;
+  background-color: #00b894;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background-color: #019874;
+}
+.edit-button {
+  padding: 8px 16px;
+  background-color: #00b894;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.edit-button:hover {
+  background-color: #019874;
+}
+
+/* Logo section on the left side of the header */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 250px; /* prevent shrinking */
+}
+
+/* "Welcome to" text next to the logo */
+.welcome-text {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Logo image styling */
+.dashboard-logo {
+  height: 100px;
+  object-fit: contain;
+}
+
+.habit-card-buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px; /* space between check-in and delete buttons */
+}
+/* MODAL BACKDROP */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MODAL CONTAINER */
+.modal {
+  background: white;
+  border-radius: 12px;
+  padding: 25px 30px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  position: relative;
+  animation: fadeInScale 0.3s ease forwards;
+}
+
+/* MODAL ANIMATION */
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* MODAL HEADER */
+.modal-header {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* MODAL BODY */
+.modal-body {
+  font-size: 1rem;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+/* MODAL FOOTER - BUTTONS CONTAINER */
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* PRIMARY BUTTON (e.g. Confirm) */
+.modal-btn-primary {
+  padding: 10px 22px;
+  background-color: #3a86ff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.25s ease;
+}
+
+.modal-btn-primary:hover {
+  background-color: #265fcc;
+}
+
+/* SECONDARY BUTTON (e.g. Cancel) */
+.modal-btn-secondary {
+  padding: 10px 22px;
+  background-color: #ccc;
+  border: none;
+  border-radius: 6px;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.25s ease;
+}
+
+.modal-btn-secondary:hover {
+  background-color: #aaa;
+}
+
+/* BUTTONS: Slight spacing & consistent style (for habit action buttons) */
+.checkin-button, .delete-button, .edit-button {
+  min-width: 100px;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  transition: background-color 0.2s ease;
+}
+
+/* Disabled check-in button */
+.checkin-button:disabled {
+  background-color: #b2dfdb;
+  cursor: not-allowed;
+  color: #555;
+}
+
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem; /* spacing between fields */
+}
+
+.modal-content label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.filter-label {
+  margin-left: 10px;
+}
